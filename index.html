@@ -80,7 +80,7 @@ footer{border-top-color:#00000012}
 </head>
 <body>
 <header><div class="wrap"><div class="logo">Aurevo Edge</div>
-<nav><a href="#services">For freshers</a><a href="#colleges">For colleges</a><a href="#companies">For companies</a><a href="#fees">Fees</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<nav><a href="#services">For freshers</a><a href="#colleges">For colleges</a><a href="#companies">For companies</a><a href="#fees">Fees</a><a href="#about">About</a><a href="#contact">Contact</a><a href="https://forms.gle/egUZCxY1XiKno2Pt9" target="_blank" rel="noopener"><b>Register</b></a></nav></div></header>
 
 <div class="hero"><div class="wrap">
 <div>
@@ -88,6 +88,7 @@ footer{border-top-color:#00000012}
 <h1>Build your <em>edge</em> in HR, AI and Excel.</h1>
 <p>Practical, simple guidance for students, job seekers and HR professionals.</p>
 <a class="btn main" href="https://topmate.io/anshika_kush" target="_blank" rel="noopener">Book a 1:1 session</a>
+<a class="btn" href="https://forms.gle/egUZCxY1XiKno2Pt9" target="_blank" rel="noopener">Register now</a>
 <a class="btn" href="#services">See services</a>
 </div>
 <div class="tiles">
@@ -146,7 +147,8 @@ footer{border-top-color:#00000012}
 
 <section id="contact"><div class="wrap">
 <h2>Contact and follow</h2>
-<a class="btn main" href="mailto:anshikakush1333@gmail.com">Email us</a>
+<a class="btn main" href="https://forms.gle/egUZCxY1XiKno2Pt9" target="_blank" rel="noopener">Register</a>
+<a class="btn" href="mailto:anshikakush1333@gmail.com">Email us</a>
 <a class="btn" href="https://www.instagram.com/aurevoedge/" target="_blank" rel="noopener">Instagram</a>
 <a class="btn" href="https://www.youtube.com/@aurevoedge2511" target="_blank" rel="noopener">YouTube</a>
 <a class="btn" href="https://topmate.io/anshika_kush" target="_blank" rel="noopener">Topmate</a>
@@ -168,9 +170,10 @@ var A={
  'Colleges':'For colleges: placement readiness workshop, mock interview drive, resume and LinkedIn clinic, and AI tools for students and HR.',
  'Companies':'For companies: HR MIS and dashboard training (Excel, Power BI) and Google Sheets automation (reminder mails, trackers). Charges are on request.',
  'Charges':'Freshers: \u20B9500 per candidate, with 10% off: \u20B9450.\nColleges: \u20B9500 per student, with 10% off: \u20B9450.\nCompanies: on request.\nCharges may vary.',
+ 'Register':'Fill the registration form: forms.gle/egUZCxY1XiKno2Pt9\nWe will contact you by email.',
  'Contact':'Book a 1:1 session on topmate.io/anshika_kush or email anshikakush1333@gmail.com.'
 };
-var keys=[[/charg|fee|price|cost|off|discount|kitn|paisa|rupee/i,'Charges'],[/college|student|placement/i,'Colleges'],[/compan|dashboard|automation|mis/i,'Companies'],[/fresher|resume|mock|interview|linkedin|naukri|career/i,'Freshers'],[/contact|book|email|call|register/i,'Contact'],[/service|offer|help/i,'All services']];
+var keys=[[/register|registration|sign/i,'Register'],[/charg|fee|price|cost|off|discount|kitn|paisa|rupee/i,'Charges'],[/college|student|placement/i,'Colleges'],[/compan|dashboard|automation|mis/i,'Companies'],[/fresher|resume|mock|interview|linkedin|naukri|career/i,'Freshers'],[/contact|book|email|call/i,'Contact'],[/service|offer|help/i,'All services']];
 var box=document.getElementById('bot'),btn=document.getElementById('botbtn'),log=document.getElementById('log');
 function say(text,me){var d=document.createElement('div');if(me)d.className='me';d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight}
 function reply(question,key){say(question,true);say(key?A[key]:'I can only answer about services, charges and contact. For anything else, please email anshikakush1333@gmail.com.')}
