@@ -76,11 +76,16 @@ dialog[open] .demo div{animation:in .5s forwards}
 .fb{max-width:640px;background:#fff;border:1px solid #ece6f7;border-radius:18px;padding:22px;box-shadow:0 8px 22px #3b2a7a12}
 .stars button{border:0;background:none;font-size:36px;color:#d8d4ea;cursor:pointer;padding:0 3px}.stars button.on{color:#f0a020}
 .fb textarea{width:100%;border:1px solid #cfc8e8;border-radius:12px;padding:12px;font:16px "Segoe UI",Arial;margin:8px 0}
+#tools{--a:#6b46e5;background:#f3edff}#faq{--a:#14a58f}
+.box{background:#fff;border:1px solid #ece6f7;border-radius:18px;padding:22px;box-shadow:0 8px 22px #3b2a7a12}
+#quiz label{display:block;padding:6px 0;cursor:pointer}#score{font-weight:700;margin-top:10px}#score ul{font-weight:400}
+.q{font-size:20px;font-weight:700;color:#1f1a3d}
+.faq{max-width:760px}.faq details{background:#fff;border:1px solid #ece6f7;border-radius:14px;padding:14px 18px;margin-bottom:10px}.faq summary{font-weight:700;cursor:pointer}.faq p{margin:8px 0 0}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="#top">Aurevo Edge</a>
-<nav><a href="#services">For freshers</a><a href="#colleges">For colleges</a><a href="#companies">For companies</a><a href="#fees">Fees</a><a href="#about">About</a><a href="#contact">Contact</a><a class="reg" data-register>Register</a></nav></div></header>
+<nav><a href="#services">For freshers</a><a href="#colleges">For colleges</a><a href="#companies">For companies</a><a href="#tools">Free tools</a><a href="#fees">Fees</a><a href="#about">About</a><a href="#contact">Contact</a><a class="reg" data-register>Register</a></nav></div></header>
 
 <div class="hero" id="top"><div class="wrap">
 <div>
@@ -157,6 +162,46 @@ dialog[open] .demo div{animation:in .5s forwards}
 </div>
 <a class="btn" href="https://anshikasharma125.github.io/PORTFOLIO/" target="_blank" rel="noopener">View portfolio</a>
 </div></section>
+
+<section id="tools"><div class="wrap">
+<h2>Free tools</h2>
+<div class="two">
+<div class="box">
+<h3>&#127919; Resume score check</h3>
+<p>Tick what is true for your resume. Nothing is saved or sent.</p>
+<div id="quiz">
+<label><input type="checkbox" data-tip="Add a headline with your target role and 2 to 3 key skills."> My headline shows my role and key skills</label>
+<label><input type="checkbox" data-tip="Replace the generic objective with a 3 line summary about you."> I have a short summary, not a generic objective</label>
+<label><input type="checkbox" data-tip="Add true numbers: people, records, reports or time saved."> My work points include numbers</label>
+<label><input type="checkbox" data-tip="Start points with action words like handled, built or improved."> My points start with action words</label>
+<label><input type="checkbox" data-tip="Match your skills with the words in the job description."> My skills match the job description</label>
+<label><input type="checkbox" data-tip="Keep it to 1 page as a fresher, 2 pages at most."> It is 1 to 2 pages long</label>
+<label><input type="checkbox" data-tip="Use simple headings and one column, without heavy graphics."> The layout is simple and easy to scan</label>
+<label><input type="checkbox" data-tip="Read it aloud once and ask a friend to check spelling."> I have checked spelling and dates</label>
+</div>
+<button class="btn main" id="scorebtn" type="button">Show my score</button>
+<div id="score" role="status"></div>
+<p><small>A quick self check, not an ATS score or a promise of selection.</small></p>
+</div>
+<div class="box">
+<h3>&#128161; Interview question of the day</h3>
+<p class="q" id="qq"></p>
+<button class="btn" id="showa" type="button">Show how to answer</button>
+<p id="qa" hidden></p>
+<button class="btn" id="nextq" type="button">Another question</button>
+</div>
+</div></div></section>
+
+<section id="faq"><div class="wrap">
+<h2>Questions people ask</h2>
+<div class="faq">
+<details><summary>Who can join?</summary><p>Students, freshers, job seekers, HR professionals, colleges and companies.</p></details>
+<details><summary>How do I register?</summary><p>Tap Register at the top of the page and fill the short form. We will contact you by email.</p></details>
+<details><summary>How much does it cost?</summary><p>&#8377;500 per candidate or student, &#8377;450 after 10% off. Charges may vary by service. Companies: on request.</p></details>
+<details><summary>What should I keep ready?</summary><p>Your latest resume, the role you are targeting and your main questions.</p></details>
+<details><summary>Do you guarantee a job or placement?</summary><p>No. We help you prepare and improve; selection is decided by the employer.</p></details>
+<details><summary>How are my details used?</summary><p>Only to contact you and keep a record of your sessions. Email us if you want them deleted.</p></details>
+</div></div></section>
 
 <section id="note"><div class="wrap">
 <div class="note">
@@ -262,6 +307,33 @@ document.getElementById('fb').onsubmit=function(e){e.preventDefault();var t=docu
 if(!rating&&!t){m.textContent='Please choose a rating or write a few words.';return}
 m.textContent='Your email app will open. Press Send there. If nothing opens, email anshikakush1333@gmail.com.';
 location.href='mailto:anshikakush1333@gmail.com?subject='+encodeURIComponent('Aurevo Edge feedback')+'&body='+encodeURIComponent('Rating: '+(rating||'not given')+' / 5\n\n'+t)};
+})();
+</script>
+<script>
+(function(){
+var boxes=[].slice.call(document.querySelectorAll('#quiz input'));
+document.getElementById('scorebtn').onclick=function(){
+var n=boxes.filter(function(b){return b.checked}).length,tips=boxes.filter(function(b){return !b.checked}),o=document.getElementById('score');
+o.textContent='Your score: '+n+' / '+boxes.length+'. '+(n>=7?'Strong base.':n>=4?'Good start, a few things to fix.':'Needs work, and it is very fixable.');
+if(tips.length){var u=document.createElement('ul');tips.forEach(function(b){var l=document.createElement('li');l.textContent=b.dataset.tip;u.appendChild(l)});o.appendChild(u)}};
+var Q=[
+['Tell me about yourself.','Present role or study, two strengths with an example, and why this role. Keep it under 90 seconds.'],
+['How would you handle a new joiner with pending documents?','Checklist with status, a reminder before the deadline, then inform the HRBP or manager.'],
+['How do you keep employee records accurate?','One system of record, a standard way of entry, and a regular check for mismatches.'],
+['An employee says their leave balance is wrong. What do you do?','Listen, check attendance and leave records, correct or explain, and reply with a timeline.'],
+['What steps do you follow in an employee exit?','Resignation acceptance, notice period, clearance, exit interview, full and final inputs, letters, system update.'],
+['How do you source candidates for a hard role?','Understand the must-haves, use search strings and referrals, try more than one channel and review what works.'],
+['Which HR metrics do you track?','Name a few you know, such as attrition or turnaround time, and say what action each one leads to.'],
+['How can AI help HR, and where should you be careful?','Drafts and summaries help. Do not share personal data with public tools, and always review the output.'],
+['Tell me about a process you improved.','Problem, what you did, result. Use only true numbers.'],
+['How do you handle two urgent requests at once?','Check deadline and impact, tell both people the plan, and close them one by one.'],
+['What is your weakness?','Pick a real, small one and say what you are doing to improve it.'],
+['Why do you want to change your job?','Stay positive: what you want to learn or do next. Do not blame anyone.']];
+var i=Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/86400000)%Q.length,q=document.getElementById('qq'),a=document.getElementById('qa');
+function show(){q.textContent=Q[i][0];a.textContent=Q[i][1];a.hidden=true}
+document.getElementById('showa').onclick=function(){a.hidden=false};
+document.getElementById('nextq').onclick=function(){i=(i+1)%Q.length;show()};
+show();
 })();
 </script>
 </body>
