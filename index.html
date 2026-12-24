@@ -178,7 +178,6 @@ btn.onclick=function(){box.hidden=!box.hidden;btn.setAttribute('aria-expanded',S
 Object.keys(A).forEach(function(k){var b=document.createElement('button');b.type='button';b.textContent=k;b.onclick=function(){reply(k,k)};document.getElementById('chips').appendChild(b)});
 document.getElementById('ask').onsubmit=function(e){e.preventDefault();var i=document.getElementById('q'),v=i.value.trim();if(!v)return;var hit=keys.filter(function(x){return x[0].test(v)})[0];reply(v,hit&&hit[1]);i.value=''};
 say('Hi! Ask me about our services and charges.');
-if(location.hash==='#bot-test'){btn.click();reply('charges kitne hai','Charges')}
 })();
 </script>
 </body>
