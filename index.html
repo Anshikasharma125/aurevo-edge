@@ -72,6 +72,10 @@ dialog[open] .demo div{animation:in .5s forwards}
 #ask input{flex:1;min-width:0;border:1px solid #ccc;border-radius:10px;padding:8px}
 #ask button{border:0;background:#6b46e5;color:#fff;border-radius:10px;padding:8px 14px;cursor:pointer}
 @media(max-width:800px){.hero .wrap,.two{grid-template-columns:1fr}header.top{position:static}}
+#note{padding:40px 0;background:#fff}.note{max-width:720px;margin:0 auto;background:#fff7cf;border-radius:6px;padding:26px;box-shadow:0 14px 30px #0000001a;transform:rotate(-.8deg)}
+.fb{max-width:640px;background:#fff;border:1px solid #ece6f7;border-radius:18px;padding:22px;box-shadow:0 8px 22px #3b2a7a12}
+.stars button{border:0;background:none;font-size:36px;color:#d8d4ea;cursor:pointer;padding:0 3px}.stars button.on{color:#f0a020}
+.fb textarea{width:100%;border:1px solid #cfc8e8;border-radius:12px;padding:12px;font:16px "Segoe UI",Arial;margin:8px 0}
 </style>
 </head>
 <body>
@@ -154,6 +158,26 @@ dialog[open] .demo div{animation:in .5s forwards}
 <a class="btn" href="https://anshikasharma125.github.io/PORTFOLIO/" target="_blank" rel="noopener">View portfolio</a>
 </div></section>
 
+<section id="note"><div class="wrap">
+<div class="note">
+<h3>&#128221; A note from Anshika</h3>
+<p>No question is too basic here. If you are just starting out, changing your role or preparing for an interview, we will take it one step at a time. Bring your doubts, and we will work on them together.</p>
+<p><b>&#8212; Anshika</b></p>
+</div></div></section>
+
+<section id="feedback"><div class="wrap">
+<h2>Your feedback</h2>
+<p>Attended a session or just visited the site? Tell us what was useful and what we should improve.</p>
+<form id="fb" class="fb">
+<div class="stars" role="radiogroup" aria-label="Rating out of 5">
+<button type="button" role="radio" aria-checked="false" aria-label="1 star">&#9733;</button><button type="button" role="radio" aria-checked="false" aria-label="2 stars">&#9733;</button><button type="button" role="radio" aria-checked="false" aria-label="3 stars">&#9733;</button><button type="button" role="radio" aria-checked="false" aria-label="4 stars">&#9733;</button><button type="button" role="radio" aria-checked="false" aria-label="5 stars">&#9733;</button>
+</div>
+<textarea id="fbtext" rows="4" maxlength="600" aria-label="Your feedback" placeholder="What did you like? What should be better?"></textarea>
+<button class="btn main">Send feedback by email</button>
+<p id="fbmsg" role="status"></p>
+</form>
+</div></section>
+
 <section id="contact"><div class="wrap">
 <h2>Contact and follow</h2>
 <div class="contact">
@@ -228,6 +252,16 @@ btn.onclick=function(){box.hidden=!box.hidden;btn.setAttribute('aria-expanded',S
 Object.keys(A).forEach(function(k){var b=document.createElement('button');b.type='button';b.textContent=k;b.onclick=function(){reply(k,k)};document.getElementById('chips').appendChild(b)});
 document.getElementById('ask').onsubmit=function(e){e.preventDefault();var i=document.getElementById('q'),v=i.value.trim();if(!v)return;var h=keys.filter(function(x){return x[0].test(v)})[0];reply(v,h&&h[1]);i.value=''};
 say('Hi! Ask me about our services and charges.');
+})();
+</script>
+<script>
+(function(){
+var stars=[].slice.call(document.querySelectorAll('.stars button')),rating=0;
+stars.forEach(function(s,i){s.onclick=function(){rating=i+1;stars.forEach(function(x,j){x.classList.toggle('on',j<=i);x.setAttribute('aria-checked',String(j===i))})}});
+document.getElementById('fb').onsubmit=function(e){e.preventDefault();var t=document.getElementById('fbtext').value.trim(),m=document.getElementById('fbmsg');
+if(!rating&&!t){m.textContent='Please choose a rating or write a few words.';return}
+m.textContent='Your email app will open. Press Send there. If nothing opens, email anshikakush1333@gmail.com.';
+location.href='mailto:anshikakush1333@gmail.com?subject='+encodeURIComponent('Aurevo Edge feedback')+'&body='+encodeURIComponent('Rating: '+(rating||'not given')+' / 5\n\n'+t)};
 })();
 </script>
 </body>
