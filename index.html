@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurevo Edge | HR, AI and Excel learning</title>
+<meta name="description" content="Aurevo Edge: resume reviews, mock interviews and practical training in HR, AI for HR and Excel, by Anshika Kush.">
+<style>
+:root{--bg:#0f0d24;--card:#1a1738;--line:#34305e;--text:#f3f1ff;--mute:#bdb8e0;--gold:#f2c14e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Segoe UI",Arial,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-top:18px;padding-bottom:18px}
+.logo{font-weight:800;font-size:22px;color:var(--gold)}
+nav a{color:var(--mute);text-decoration:none;margin-left:18px}
+.hero{padding:70px 0 60px;background:radial-gradient(circle at 80% 0,#5b3fd955,transparent 55%),radial-gradient(circle at 0 100%,#c0447a33,transparent 50%)}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.12;margin:0 0 16px;max-width:760px}
+h1 em{font-style:normal;color:var(--gold)}
+h2{font-size:30px;margin:0 0 22px}h3{margin:0 0 8px;font-size:19px}
+p{margin:0 0 12px;color:var(--mute)}
+.btn{display:inline-block;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:700;margin:8px 10px 0 0;border:1.5px solid var(--gold);color:var(--gold)}
+.btn.main{background:var(--gold);color:#1a1433}
+section{padding:54px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+ul{margin:0;padding-left:20px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--mute);font-size:15px}
+/* look */
+header{position:sticky;top:0;z-index:5;background:#0f0d24e6;backdrop-filter:blur(10px);border-bottom:1px solid #ffffff14}
+.logo{background:linear-gradient(90deg,#f2c14e,#ff8a7a,#b48cff);-webkit-background-clip:text;color:transparent}
+.hero{position:relative;overflow:hidden;padding:80px 0;background:radial-gradient(circle at 85% 20%,#7c4dffaa,transparent 45%),radial-gradient(circle at 10% 100%,#ff5c8a77,transparent 45%),radial-gradient(circle at 55% 110%,#f2c14e44,transparent 40%)}
+.hero .wrap{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;align-items:center}
+h1 em{background:linear-gradient(90deg,#f2c14e,#ff8a7a,#b48cff);-webkit-background-clip:text;color:transparent}
+.tag{display:inline-block;border:1px solid #ffffff33;background:#ffffff12;border-radius:30px;padding:5px 16px;font-size:14px;margin-bottom:18px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{border-radius:22px;padding:24px 18px;font-weight:700;border:1px solid #ffffff2e;background:linear-gradient(145deg,#ffffff1f,#ffffff08);box-shadow:0 18px 40px #0006}
+.tile b{display:block;font-size:38px;margin-bottom:6px}
+.tile:nth-child(even){transform:translateY(22px)}
+.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px #0007}
+.btn.main{background:linear-gradient(90deg,#f2c14e,#ff9a6b);border-color:transparent}
+h2{font-size:34px}h2:after{content:"";display:block;width:70px;height:4px;border-radius:4px;margin-top:8px;background:var(--a,#f2c14e)}
+#services{--a:#f2c14e}#colleges{--a:#ff7aa2;background:#14112e}#companies{--a:#5fd3c4}
+.card{border-top:4px solid var(--a,#b48cff);background:linear-gradient(160deg,#221e49,#161333);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-6px);box-shadow:0 16px 34px #0008}
+.ico{display:inline-flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:16px;font-size:26px;margin-bottom:14px;background:#ffffff14}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}}
+/* light background */
+body{background:#fff8f1;color:#1f1a3d}
+p,ul,footer,nav a{color:#565078}
+header{background:#fff8f1e6;border-bottom:1px solid #00000010}
+.logo,h1 em{background:linear-gradient(90deg,#e8890c,#e0457b,#6b46e5);-webkit-background-clip:text;color:transparent}
+.hero{background:radial-gradient(circle at 85% 20%,#c9b6ff,transparent 45%),radial-gradient(circle at 8% 100%,#ffc2d4,transparent 45%),radial-gradient(circle at 55% 110%,#ffe3a3,transparent 45%)}
+.tag{border-color:#6b46e533;background:#ffffffaa}
+.tile{background:linear-gradient(145deg,#ffffffee,#ffffff99);border-color:#ffffff;box-shadow:0 18px 36px #6b46e526}
+#colleges{background:#f3edff}
+#companies{background:#eafaf6}
+.card{background:#fff;border-color:#ece6f7;box-shadow:0 8px 22px #3b2a7a12}
+.card:hover{box-shadow:0 18px 34px #3b2a7a26}
+.ico{background:#f4efff}
+.btn{border-color:#6b46e5;color:#6b46e5}
+.btn.main{background:linear-gradient(90deg,#ffb23e,#ff7a8a);color:#1f1a3d;border-color:transparent}
+#services{--a:#f0a020}#colleges{--a:#e0457b}#companies{--a:#14a58f}
+footer{border-top-color:#00000012}
+.card{border-top-color:var(--a,#b48cff)}
+.price{font-size:20px}.price b{font-size:32px;color:#6b46e5}
+#botbtn{position:fixed;right:20px;bottom:20px;z-index:20;border:0;border-radius:30px;padding:14px 22px;font:700 16px "Segoe UI",Arial;color:#fff;background:linear-gradient(90deg,#6b46e5,#e0457b);box-shadow:0 10px 26px #0004;cursor:pointer}
+#bot{position:fixed;right:20px;bottom:84px;z-index:20;width:340px;max-width:calc(100vw - 40px);background:#fff;border-radius:18px;box-shadow:0 20px 50px #0004;overflow:hidden}
+#bot[hidden]{display:none}
+#bot header{position:static;padding:12px 16px;background:linear-gradient(90deg,#6b46e5,#e0457b);color:#fff}
+#bot header small{display:block;opacity:.9}
+#log{height:250px;overflow:auto;padding:12px;font-size:15px}
+#log div{padding:8px 12px;border-radius:14px;margin-bottom:8px;white-space:pre-line;background:#f4efff;color:#1f1a3d}
+#log div.me{background:#ffe3c2;margin-left:50px}
+#chips{padding:0 12px 8px;display:flex;flex-wrap:wrap;gap:6px}
+#chips button{border:1px solid #6b46e5;background:#fff;color:#6b46e5;border-radius:20px;padding:5px 11px;cursor:pointer;font-size:13px}
+#ask{display:flex;gap:6px;padding:10px 12px;border-top:1px solid #eee}
+#ask input{flex:1;min-width:0;border:1px solid #ccc;border-radius:10px;padding:8px}
+#ask button{border:0;background:#6b46e5;color:#fff;border-radius:10px;padding:8px 14px;cursor:pointer}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">Aurevo Edge</div>
+<nav><a href="#services">For freshers</a><a href="#colleges">For colleges</a><a href="#companies">For companies</a><a href="#fees">Fees</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+
+<div class="hero"><div class="wrap">
+<div>
+<span class="tag">Learn. Practise. Grow.</span>
+<h1>Build your <em>edge</em> in HR, AI and Excel.</h1>
+<p>Practical, simple guidance for students, job seekers and HR professionals.</p>
+<a class="btn main" href="https://topmate.io/anshika_kush" target="_blank" rel="noopener">Book a 1:1 session</a>
+<a class="btn" href="#services">See services</a>
+</div>
+<div class="tiles">
+<div class="tile"><b aria-hidden="true">&#127908;</b>Mock interviews</div>
+<div class="tile"><b aria-hidden="true">&#129302;</b>AI for HR</div>
+<div class="tile"><b aria-hidden="true">&#128202;</b>Excel and dashboards</div>
+<div class="tile"><b aria-hidden="true">&#127891;</b>College workshops</div>
+</div>
+</div></div>
+
+<section id="services"><div class="wrap">
+<h2>For freshers and job seekers</h2>
+<div class="grid">
+<div class="card"><span class="ico" aria-hidden="true">&#128196;</span><h3>Resume review</h3><p>Clear, honest feedback to make your resume easy to read and relevant to the role.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">&#127908;</span><h3>1:1 mock interview</h3><p>A practice interview with feedback on your answers.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">&#128188;</span><h3>LinkedIn and Naukri profile</h3><p>Improve your headline, summary and skills.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">&#129517;</span><h3>Career guidance call</h3><p>Talk through your options and plan your next step.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">&#129302;</span><h3>AI for HR workshop</h3><p>Use AI for job descriptions, screening summaries, policy replies and reports, safely.</p></div>
+</div>
+<a class="btn main" href="https://topmate.io/anshika_kush" target="_blank" rel="noopener">Book a 1:1 session</a>
+</div></section>
+
+<section id="colleges"><div class="wrap">
+<h2>For colleges</h2>
+<div class="grid">
+<div class="card"><span class="ico" aria-hidden="true">&#127891;</span><h3>Placement readiness workshop</h3><p>Resume, interview preparation and professional email writing.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">&#128101;</span><h3>Mock interview drive</h3><p>1:1 or small-group practice interviews with feedback.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">&#128221;</span><h3>Resume and LinkedIn clinic</h3><p>Hands-on help for students to improve their resume and profile.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">&#9889;</span><h3>AI tools for students and HR</h3><p>How to use AI tools correctly and safely.</p></div>
+</div>
+<a class="btn" href="mailto:anshikakush1333@gmail.com?subject=Workshop%20for%20our%20college">Ask about a college session</a>
+</div></section>
+
+<section id="companies"><div class="wrap">
+<h2>For companies</h2>
+<div class="grid">
+<div class="card"><span class="ico" aria-hidden="true">&#128202;</span><h3>HR MIS and dashboard training</h3><p>Practical training in HR reporting with Excel and Power BI.</p></div>
+<div class="card"><span class="ico" aria-hidden="true">&#128257;</span><h3>Google Sheets automation</h3><p>Reminder mails and trackers that reduce manual follow-up.</p></div>
+</div>
+<a class="btn" href="mailto:anshikakush1333@gmail.com?subject=Training%20or%20automation%20enquiry">Send an enquiry</a>
+</div></section>
+
+<section id="fees"><div class="wrap">
+<h2>Fees</h2>
+<div class="grid">
+<div class="card"><h3>Freshers and job seekers</h3><p class="price"><s>&#8377;500</s> <b>&#8377;450</b> per candidate</p><p>10% off. Charges may vary by service.</p></div>
+<div class="card"><h3>Colleges</h3><p class="price"><s>&#8377;500</s> <b>&#8377;450</b> per student</p><p>10% off. Charges may vary by session and group size.</p></div>
+<div class="card"><h3>Companies</h3><p class="price"><b>On request</b></p><p>Charges depend on the work.</p></div>
+</div></div></section>
+
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<p>Aurevo Edge is run by <strong>Anshika Kush</strong>, an HR professional from Noida with 4+ years across onboarding, employee records, exits, HR MIS and report automation.</p>
+<a class="btn" href="https://anshikasharma125.github.io/PORTFOLIO/" target="_blank" rel="noopener">View portfolio</a>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact and follow</h2>
+<a class="btn main" href="mailto:anshikakush1333@gmail.com">Email us</a>
+<a class="btn" href="https://www.instagram.com/aurevoedge/" target="_blank" rel="noopener">Instagram</a>
+<a class="btn" href="https://www.youtube.com/@aurevoedge2511" target="_blank" rel="noopener">YouTube</a>
+<a class="btn" href="https://topmate.io/anshika_kush" target="_blank" rel="noopener">Topmate</a>
+</div></section>
+
+<footer><div class="wrap">© 2026 Aurevo Edge. Sessions are for learning and guidance; they do not guarantee a job or placement.</div></footer>
+<button id="botbtn" type="button" aria-expanded="false" aria-controls="bot">Ask us</button>
+<div id="bot" hidden>
+<header><b>Aurevo Edge assistant</b><small>Automated, not a person. Messages are not saved or sent.</small></header>
+<div id="log" role="log" aria-live="polite"></div>
+<div id="chips"></div>
+<form id="ask"><input id="q" aria-label="Your question" placeholder="Type your question" maxlength="120" autocomplete="off"><button>Ask</button></form>
+</div>
+<script>
+(function(){
+var A={
+ 'All services':'Freshers: resume review, 1:1 mock interview, LinkedIn and Naukri profile, career guidance call, AI for HR workshop.\nColleges: placement readiness workshop, mock interview drive, resume and LinkedIn clinic, AI tools for students and HR.\nCompanies: HR MIS and dashboard training, Google Sheets automation.',
+ 'Freshers':'For freshers and job seekers: resume review, 1:1 mock interview, LinkedIn and Naukri profile, career guidance call and AI for HR workshop.',
+ 'Colleges':'For colleges: placement readiness workshop, mock interview drive, resume and LinkedIn clinic, and AI tools for students and HR.',
+ 'Companies':'For companies: HR MIS and dashboard training (Excel, Power BI) and Google Sheets automation (reminder mails, trackers). Charges are on request.',
+ 'Charges':'Freshers: \u20B9500 per candidate, with 10% off: \u20B9450.\nColleges: \u20B9500 per student, with 10% off: \u20B9450.\nCompanies: on request.\nCharges may vary.',
+ 'Contact':'Book a 1:1 session on topmate.io/anshika_kush or email anshikakush1333@gmail.com.'
+};
+var keys=[[/charg|fee|price|cost|off|discount|kitn|paisa|rupee/i,'Charges'],[/college|student|placement/i,'Colleges'],[/compan|dashboard|automation|mis/i,'Companies'],[/fresher|resume|mock|interview|linkedin|naukri|career/i,'Freshers'],[/contact|book|email|call|register/i,'Contact'],[/service|offer|help/i,'All services']];
+var box=document.getElementById('bot'),btn=document.getElementById('botbtn'),log=document.getElementById('log');
+function say(text,me){var d=document.createElement('div');if(me)d.className='me';d.textContent=text;log.appendChild(d);log.scrollTop=log.scrollHeight}
+function reply(question,key){say(question,true);say(key?A[key]:'I can only answer about services, charges and contact. For anything else, please email anshikakush1333@gmail.com.')}
+btn.onclick=function(){box.hidden=!box.hidden;btn.setAttribute('aria-expanded',String(!box.hidden))};
+Object.keys(A).forEach(function(k){var b=document.createElement('button');b.type='button';b.textContent=k;b.onclick=function(){reply(k,k)};document.getElementById('chips').appendChild(b)});
+document.getElementById('ask').onsubmit=function(e){e.preventDefault();var i=document.getElementById('q'),v=i.value.trim();if(!v)return;var hit=keys.filter(function(x){return x[0].test(v)})[0];reply(v,hit&&hit[1]);i.value=''};
+say('Hi! Ask me about our services and charges.');
+if(location.hash==='#bot-test'){btn.click();reply('charges kitne hai','Charges')}
+})();
+</script>
+</body>
+</html>
