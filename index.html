@@ -84,11 +84,12 @@ dialog[open] .demo div{animation:in .5s forwards}
 .rush{background:#ffe3c2;padding:14px 0}.rush .wrap{display:flex;gap:10px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap}.rush b{font-size:19px}.rush .btn{margin:0}
 .stamp{width:150px;height:150px;border-radius:50%;border:5px double #b7791f;color:#8a5a0c;background:#fff6dd;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;transform:rotate(-9deg);flex:none}.stamp b{font-size:46px;line-height:1}.stamp small{font-weight:700;font-size:11px;text-transform:uppercase;padding:0 12px;line-height:1.35}
 .teacher{display:flex;gap:30px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.teacher .text{flex:1;min-width:250px}.sub{margin:28px 0 12px}.card .price{font-size:34px}
+.pick{display:block;text-decoration:none;cursor:pointer;color:inherit}.pick h3{color:#1f1a3d}.pick span.go{color:#6b46e5;font-weight:700;margin-top:auto}.pick.on{border-color:#6b46e5;box-shadow:0 0 0 2px #6b46e5}details.fee{margin-top:22px;background:#fff;border:1px solid #ece6f7;border-radius:14px;padding:14px 18px;max-width:760px}details.fee summary{font-weight:700;cursor:pointer;color:#6b46e5}details.fee table{width:100%;border-collapse:collapse;margin-top:10px}details.fee th,details.fee td{text-align:left;padding:9px 6px;border-top:1px solid #ece6f7;vertical-align:top}details.fee td{color:#1f1a3d}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="logo" href="#top">Aurevo Edge</a>
-<nav><a href="#tuition">Class 11&ndash;12 tuition</a><a href="#services">For freshers</a><a href="#colleges">For colleges</a><a href="#tools">Free tools</a><a href="#fees">Fees</a><a href="#about">About</a><a href="#contact">Contact</a><a class="reg" data-register>Register</a></nav></div></header>
+<nav><a href="#tuition">School students</a><a href="#colleges">Colleges</a><a href="#services">Freshers</a><a href="#tools">Free tools</a><a href="#about">About</a><a href="#contact">Contact</a><a class="reg" data-register>Register</a></nav></div></header>
 
 <div class="hero" id="top"><div class="wrap">
 <div>
@@ -96,8 +97,8 @@ dialog[open] .demo div{animation:in .5s forwards}
 <h1>Build your <span class="grad">edge</span> in HR, AI and Excel.</h1>
 <p>Practical, simple guidance for school students, job seekers, HR professionals and colleges.</p>
 <a class="btn main" href="https://topmate.io/anshika_kush" target="_blank" rel="noopener">Book a 1:1 session</a>
-<a class="btn" href="#tuition">Class 11&ndash;12 tuition</a>
-<a class="btn" href="#services">See services</a>
+
+<a class="btn" href="#offer">See services</a>
 </div>
 <div class="tiles">
 <button class="tile" data-open="mock"><b aria-hidden="true">&#127908;</b>Mock interviews<small>Tap to see domains</small></button>
@@ -108,8 +109,17 @@ dialog[open] .demo div{animation:in .5s forwards}
 </div></div>
 <div class="rush"><div class="wrap"><b>New Business Studies batch starts 7 January 2027</b><span>Class 11 and 12, online. The demo class is free.</span><a class="btn" href="mailto:anshikakush1333@gmail.com?subject=Free%20demo%20class&body=Child%27s%20class%3A%0ABoard%3A">Book free demo</a></div></div>
 
+<section id="offer"><div class="wrap">
+<h2>What Aurevo Edge offers</h2>
+<p>Choose who you are to see the details.</p>
+<div class="grid">
+<a class="card pick" href="#tuition"><span class="ico">&#128218;</span><h3>For school students</h3><p>Class 11 and 12 Business Studies tuition, online.</p><span class="go">See details &#8594;</span></a>
+<a class="card pick" href="#colleges"><span class="ico">&#127891;</span><h3>For colleges</h3><p>Placement readiness workshops, mock interview drives and resume clinics.</p><span class="go">See details &#8594;</span></a>
+<a class="card pick" href="#services"><span class="ico">&#128188;</span><h3>For freshers and job seekers</h3><p>Resume review, mock interviews, profile help, AI for HR and Excel.</p><span class="go">See details &#8594;</span></a>
+</div></div></section>
+
 <section id="tuition"><div class="wrap">
-<h2>Class 11&ndash;12 Business Studies tuition</h2>
+<h2>For school students: Class 11&ndash;12 Business Studies tuition</h2>
 <p><strong>Stop memorising. Start understanding Business Studies.</strong> Real corporate examples, then practise writing answers the way the board exam asks for them.</p>
 <div class="teacher"><div class="stamp"><b>98</b><small>marks in Class 12<br>Business Studies</small></div>
 <div class="text"><h3>Your teacher: a management professional with 4+ years in corporate HR</h3>
@@ -121,15 +131,28 @@ dialog[open] .demo div{animation:in .5s forwards}
 <div class="card"><h3>Board preparation</h3><p>Previous years' questions, answer writing and timed mock papers with feedback.</p></div>
 <div class="card"><h3>Live online classes</h3><p>Weekday evenings after 7:30 pm, and Saturday and Sunday mornings. Your batch timing is shared before it starts. Time for doubts.</p></div>
 <div class="card"><h3>Parent updates</h3><p>A simple monthly update on progress.</p></div>
-</div>
-<h3 class="sub">Tuition fees</h3>
-<div class="grid">
-<div class="card"><h3>Demo class</h3><div class="price">Free</div><p>1 day, before you decide.</p></div>
-<div class="card"><h3>Group study</h3><div class="price">&#8377;1,500</div><p>per student, per month. Class 11 and Class 12 batches are separate.</p></div>
-<div class="card"><h3>1-to-1 sessions</h3><div class="price">&#8377;2,500</div><p>per student, per month. For Class 11 or Class 12.</p></div>
-</div>
+<details class="fee"><summary>View fee structure</summary><table>
+<tr><th>Demo class</th><td>Free (1 day, before you decide)</td></tr>
+<tr><th>Group study</th><td>&#8377;1,500 per student, per month. Class 11 and Class 12 batches are separate.</td></tr>
+<tr><th>1-to-1 sessions</th><td>&#8377;2,500 per student, per month.</td></tr>
+</table></details>
 <p class="sub">Parents, please send the enquiry with your child's class and board. We will reply by email with batch timings.</p>
 <a class="btn main" href="mailto:anshikakush1333@gmail.com?subject=Business%20Studies%20tuition%20enquiry&body=Child%27s%20class%3A%0ABoard%3A">Send a tuition enquiry</a>
+</div></section>
+
+<section id="colleges"><div class="wrap">
+<h2>For colleges</h2>
+<div class="grid">
+<div class="card"><span class="ico">&#127891;</span><h3>Placement readiness workshop</h3><p>Resume, interview preparation and professional email writing.</p><button class="more" data-open="college">See the plan &#8594;</button></div>
+<div class="card"><span class="ico">&#128101;</span><h3>Mock interview drive</h3><p>1:1 or small-group practice interviews with feedback.</p></div>
+<div class="card"><span class="ico">&#128221;</span><h3>Resume and LinkedIn clinic</h3><p>Hands-on help for students to improve their resume and profile.</p></div>
+<div class="card"><span class="ico">&#9889;</span><h3>AI tools for students and HR</h3><p>How to use AI tools correctly and safely.</p></div>
+</div>
+<a class="btn" href="mailto:anshikakush1333@gmail.com?subject=Workshop%20for%20our%20college">Ask about a college session</a>
+<details class="fee"><summary>View fees for colleges</summary><table>
+<tr><th>College workshop</th><td>&#8377;10,000 per batch: 2 hours, up to 40 students.</td></tr>
+<tr><th>Demo session</th><td>Free, 45 minutes.</td></tr>
+</table></details>
 </div></section>
 
 <section id="services"><div class="wrap">
@@ -149,32 +172,16 @@ dialog[open] .demo div{animation:in .5s forwards}
 <div class="card"><span class="ico">&#128202;</span><h3>Excel and dashboards</h3><p>Excel from basics, and HR dashboards with practice.</p><button class="more" data-open="excel">See topics &#8594;</button></div>
 </div>
 <a class="btn main" href="https://topmate.io/anshika_kush" target="_blank" rel="noopener">Book a 1:1 session</a>
+<details class="fee"><summary>View fees</summary><table>
+<tr><th>Career guidance call</th><td>&#8377;399 &middot; 30 minutes, with a 30-day plan</td></tr>
+<tr><th>Resume review</th><td>&#8377;499 &middot; 30 minutes, with written changes</td></tr>
+<tr><th>LinkedIn and Naukri profile</th><td>&#8377;699 &middot; 45 minutes, with a new headline and summary</td></tr>
+<tr><th>Mock interview</th><td>&#8377;799 &middot; 45 minutes, with written feedback</td></tr>
+<tr><th>Job-ready pack</th><td>&#8377;1,499 &middot; resume review, profile and mock interview (&#8377;1,997 one by one)</td></tr>
+<tr><th>AI for HR</th><td>&#8377;1,499 &middot; 4 live sessions of 60 minutes</td></tr>
+<tr><th>Excel and dashboards</th><td>&#8377;1,999 &middot; 6 live sessions of 60 minutes, with practice files</td></tr>
+</table></details>
 </div></section>
-
-<section id="colleges"><div class="wrap">
-<h2>For colleges</h2>
-<div class="grid">
-<div class="card"><span class="ico">&#127891;</span><h3>Placement readiness workshop</h3><p>Resume, interview preparation and professional email writing.</p><button class="more" data-open="college">See the plan &#8594;</button></div>
-<div class="card"><span class="ico">&#128101;</span><h3>Mock interview drive</h3><p>1:1 or small-group practice interviews with feedback.</p></div>
-<div class="card"><span class="ico">&#128221;</span><h3>Resume and LinkedIn clinic</h3><p>Hands-on help for students to improve their resume and profile.</p></div>
-<div class="card"><span class="ico">&#9889;</span><h3>AI tools for students and HR</h3><p>How to use AI tools correctly and safely.</p></div>
-</div>
-<a class="btn" href="mailto:anshikakush1333@gmail.com?subject=Workshop%20for%20our%20college">Ask about a college session</a>
-</div></section>
-
-<section id="fees"><div class="wrap">
-<h2>Fees</h2>
-<p>For freshers, job seekers and colleges. Tuition fees are in the <a href="#tuition">tuition section</a>.</p>
-<div class="grid">
-<div class="card"><h3>Job-ready pack</h3><div class="price">&#8377;1,499</div><p>Resume review, LinkedIn and Naukri profile and mock interview. &#8377;1,997 if booked one by one.</p><a class="btn main" data-register>Register</a></div>
-<div class="card"><h3>Resume review</h3><div class="price">&#8377;499</div><p>30 minutes, with written changes.</p></div>
-<div class="card"><h3>Mock interview</h3><div class="price">&#8377;799</div><p>45 minutes, with written feedback.</p></div>
-<div class="card"><h3>LinkedIn and Naukri profile</h3><div class="price">&#8377;699</div><p>45 minutes, with a new headline and summary.</p></div>
-<div class="card"><h3>Career guidance call</h3><div class="price">&#8377;399</div><p>30 minutes, with a plan for the next 30 days.</p></div>
-<div class="card"><h3>AI for HR</h3><div class="price">&#8377;1,499</div><p>4 live sessions of 60 minutes.</p></div>
-<div class="card"><h3>Excel and dashboards</h3><div class="price">&#8377;1,999</div><p>6 live sessions of 60 minutes, with practice files.</p></div>
-<div class="card"><h3>College workshop</h3><div class="price">&#8377;10,000</div><p>per batch: 2 hours, up to 40 students. A free 45-minute demo first.</p></div>
-</div></div></section>
 
 <section id="about"><div class="wrap">
 <h2>About</h2>
@@ -223,7 +230,7 @@ dialog[open] .demo div{animation:in .5s forwards}
 <div class="faq">
 <details><summary>Who can join?</summary><p>Class 11 and 12 students (Business Studies), freshers, job seekers, HR professionals and colleges.</p></details>
 <details><summary>How do I register?</summary><p>For tuition, tap "Send a tuition enquiry". For everything else, tap Register and fill the short form. We will contact you by email.</p></details>
-<details><summary>How much does it cost?</summary><p>Each service has its own price in the Fees section. Tuition is &#8377;1,500 a month in a group and &#8377;2,500 a month 1-to-1.</p></details>
+<details><summary>How much does it cost?</summary><p>It depends on the service. Open your section under "What Aurevo Edge offers" and tap the fee line.</p></details>
 <details><summary>What should I keep ready?</summary><p>For career sessions: your latest resume, target role and main questions. For tuition: your class and board.</p></details>
 <details><summary>How long is a session?</summary><p>30 to 60 minutes for individual sessions, as shown in Fees. The college workshop is 2 hours.</p></details>
 <details><summary>Is it online or offline?</summary><p>Online, on Google Meet.</p></details>
@@ -300,6 +307,20 @@ dialog[open] .demo div{animation:in .5s forwards}
 <div id="chips"></div>
 <form id="ask"><input id="q" aria-label="Your question" placeholder="Type your question" maxlength="120" autocomplete="off"><button>Ask</button></form>
 </div>
+<script>
+(function(){
+var ids=['tuition','colleges','services'],picks=[].slice.call(document.querySelectorAll('.pick'));
+function show(){
+var h=location.hash.slice(1);
+ids.forEach(function(id){document.getElementById(id).style.display=id===h?'':'none'});
+picks.forEach(function(p){p.classList.toggle('on',p.hash==='#'+h)});
+if(ids.indexOf(h)>-1)document.getElementById(h).scrollIntoView();
+}
+window.addEventListener('hashchange',show);
+picks.forEach(function(p){p.addEventListener('click',function(){if(location.hash===p.hash)show()})});
+show();
+})();
+</script>
 <script>
 (function(){
 var FORM='https://docs.google.com/forms/d/e/1FAIpQLSdWPLzZ2VwcH7iTk7NaR4-tIcQzihf5DnRwLUUKuwkVyXi2mg/viewform';
